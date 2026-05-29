@@ -1,0 +1,4 @@
+<resources>
+  <string name="app_name">Disable Target API Block</string>
+  <string name="xposed_desc">Odblokuj instalację aplikacji przeznaczonych dla starszych wersji Androida</string>
+</resources>
